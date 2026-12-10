@@ -2,7 +2,7 @@
 project:
   wokwi_id:     482981149388731393       # Set this to the ID of your Wokwi project (the number from the project's URL)
   title:        "2 to 1 MUX"      # Project title
-  author:       "Robby"      # Your name
+  author:       "Robby kurniawan"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  ""      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
